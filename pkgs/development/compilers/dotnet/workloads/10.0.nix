@@ -3,8 +3,8 @@
 {
   sdkBand = "10.0.400";
   featureBands = {
-    "10.0.115" = "10.0.100";
-    "10.0.404" = "10.0.400";
+    "10.0.116" = "10.0.100";
+    "10.0.405" = "10.0.400";
   };
   manifestVersions = {
     "microsoft.net.sdk.android" = "10.0.100/36.1.2";
@@ -13,16 +13,16 @@
     "microsoft.net.sdk.macos" = "10.0.100/26.0.11017";
     "microsoft.net.sdk.maui" = "10.0.100/10.0.0";
     "microsoft.net.sdk.tvos" = "10.0.100/26.0.11017";
-    "microsoft.net.workload.emscripten.current" = "10.0.100/10.0.115";
-    "microsoft.net.workload.emscripten.net6" = "10.0.100/10.0.115";
-    "microsoft.net.workload.emscripten.net7" = "10.0.100/10.0.115";
-    "microsoft.net.workload.emscripten.net8" = "10.0.100/10.0.115";
-    "microsoft.net.workload.emscripten.net9" = "10.0.100/10.0.115";
-    "microsoft.net.workload.mono.toolchain.current" = "10.0.100/10.0.115";
-    "microsoft.net.workload.mono.toolchain.net6" = "10.0.100/10.0.115";
-    "microsoft.net.workload.mono.toolchain.net7" = "10.0.100/10.0.115";
-    "microsoft.net.workload.mono.toolchain.net8" = "10.0.100/10.0.115";
-    "microsoft.net.workload.mono.toolchain.net9" = "10.0.100/10.0.115";
+    "microsoft.net.workload.emscripten.current" = "10.0.100/10.0.116";
+    "microsoft.net.workload.emscripten.net6" = "10.0.100/10.0.116";
+    "microsoft.net.workload.emscripten.net7" = "10.0.100/10.0.116";
+    "microsoft.net.workload.emscripten.net8" = "10.0.100/10.0.116";
+    "microsoft.net.workload.emscripten.net9" = "10.0.100/10.0.116";
+    "microsoft.net.workload.mono.toolchain.current" = "10.0.100/10.0.116";
+    "microsoft.net.workload.mono.toolchain.net6" = "10.0.100/10.0.116";
+    "microsoft.net.workload.mono.toolchain.net7" = "10.0.100/10.0.116";
+    "microsoft.net.workload.mono.toolchain.net8" = "10.0.100/10.0.116";
+    "microsoft.net.workload.mono.toolchain.net9" = "10.0.100/10.0.116";
   };
 
   # All pack hashes (keyed by lowercase pname/version)
@@ -375,11 +375,11 @@
       kind = "sdk";
       hash = "sha512-LghW17Cx0io5EQ5gCZA0hUG2OtWJgoXHiqjOiJ02xBB9g1j1GSTUhWaMpG8XCiQuD9Yu7Tni+TJw2D9EvqwLgw==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.cache.linux-arm64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.cache.linux-arm64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Cache.linux-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-CtlO6pepdZ/lWivE2BfWhJJxHUpeozl5KabK+UsveAGZt0litzZS3w9QakmP1KH80xrDD45mfO9LndOVP2N2Hw==";
+      hash = "sha512-NerpJ58VnIN3DLwSA9pCr4iyCWJBJLMjjAfl/dE2tZ4i9bAQSuAkpfHVGJ0zH12Tx3ajWImo46Zm1kN4k7zNow==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.cache.linux-arm64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Cache.linux-arm64";
@@ -387,11 +387,11 @@
       kind = "sdk";
       hash = "sha512-bt8375aoaloSe9OmDRGrGcdbuhAv+kED0s/VYHe0+L9erD641c4cSRkRYx5Of5t8xAcaL5Odk8yKzILLIMwZHg==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.cache.linux-x64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.cache.linux-x64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Cache.linux-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-KMHD+3Da8APBCYV4RrQyKL7nPapCGxrlk2rzPYEJMygxoVwUQ2z0RZ6Ynhc23unsj8FAy4Hh8d6sXuXVehmRcA==";
+      hash = "sha512-Ej25vtJIIqNA0aMcv0LrX1VWgPy5mUa0AhfphZ8R7uHazGNTHSmCplJXWvTSAj2BDKbebmaepltXYVrqB4NY+A==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.cache.linux-x64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Cache.linux-x64";
@@ -399,11 +399,11 @@
       kind = "sdk";
       hash = "sha512-/kx3pXxTgZjAwMunJ0vHGLUixrwpa1xke/LZf6V5Ux3abaphdOEt1MJ+X+rTMNvwi58qFYQgnP9KFPBenm7eUQ==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.cache.osx-arm64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.cache.osx-arm64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Cache.osx-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-Mhv0hqqCy4zyfEJUhABczloNkaiogEesYANlcUOyQ8w5/5lk3AKmlk8Q5XC2aXrXQl2gNM21HV0UVOQMEirWlw==";
+      hash = "sha512-E4GmKpV5+XgGi0TAfGY9qApSyjpx/ijE/ItrOICt3aoFw3xu3xzyB87JNMSCVMGhODdI+vV8vU95cgBHE3VrvA==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.cache.osx-arm64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Cache.osx-arm64";
@@ -411,11 +411,11 @@
       kind = "sdk";
       hash = "sha512-tA2E+AnruF8+ndr5IqbukrftTXwcKzharoSrVF94f4Qy+PUvoAYeqVBlWhpOgoG7ZCPXo/KIKUhjanLDohpT0A==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.node.linux-arm64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.node.linux-arm64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Node.linux-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-sA+zFundlpujgL2oXZdQlzfARf6lcTPO3UaPObfb1Kd950itSHAvT/M2UXauDJhnhhApFOjsofmi208nZOpoFg==";
+      hash = "sha512-lGBwNQovDHXD1f8BuXDG014lQLzFWfNZzT1Du05TTuu3NQ+4JdCJPPEzjp17FQFin1qcG+bJJ6pLmPjAsbprwg==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.node.linux-arm64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Node.linux-arm64";
@@ -423,11 +423,11 @@
       kind = "sdk";
       hash = "sha512-mMBnFsWYlz/6RmjZB6VSVdhX+0e8nm2PnYLy/LnndH1fIsJp6Q9mKVzmVNnKinIzl6w2yl5WGx1awdtRD3wbww==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.node.linux-x64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.node.linux-x64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Node.linux-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-FYCSuAnDeUaIU24oFXmnoWxVXx6hgMHmbmQLG797vjOS3aIGY7pr7DSAkQrkW0Zm1WrWge1XBICBgl/jw5dIvA==";
+      hash = "sha512-JLVGR+9ubkbiGhQoTzxL7yfWIiWrDBP1oA0GZimPuYMRsVdeYcikMdOh8r/U0ibIGHb0akhSfv78iIZVEoy8uQ==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.node.linux-x64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Node.linux-x64";
@@ -435,11 +435,11 @@
       kind = "sdk";
       hash = "sha512-H4W4R/Lz9N6wEQytnehciLzTAc32NPt3AsFFWcm27V96Cdj7fS8t7TiyzZW6Fj33XM68ZUkjzE0flcp1Lv8Oeg==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.node.osx-arm64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.node.osx-arm64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Node.osx-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-CLaeS01pS+MrGHh0Qwl92HefPom4erKR6yVCpwOAtZytcD+bYDgQQBagRlKUszntUmfd15St+LbAyOSsR3s53A==";
+      hash = "sha512-cYBEb+aiBphU2s6OvvqNcCFe1YT4XIYqoTed3do+QsvAGco/0cz6mOOTrLzzb8DyetSrDy6N3TTooOjbXU0muQ==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.node.osx-arm64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Node.osx-arm64";
@@ -447,11 +447,11 @@
       kind = "sdk";
       hash = "sha512-UJeFW/llxhp8eqkEHwznUeGoy4GoPvW/BWGZcJhm3WTxI7u3sJeBA0nUPAIvm+K9yFPsy63TSzFmGZ5NQweYYQ==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.python.osx-arm64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.python.osx-arm64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Python.osx-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-bAaCPZPJ1JtCJpb7Qv/SJhu2atmY1tPg64cCp3pwi+f38mvIgLLwe552hd4F8paaq3NQqCnGy/zy9ACuqrEunA==";
+      hash = "sha512-MqlfwKb6rTqshGOer+REE9G/PiqNKtv4JcW2UbQMraiKG4xnxrkdUHNIm5G9dVxtHxIwclvhwc2I0shBKx+gJQ==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.python.osx-arm64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Python.osx-arm64";
@@ -459,11 +459,11 @@
       kind = "sdk";
       hash = "sha512-S+W5/dDX5LOu6q0smwT7MMpB+r8xUEmoP07Vj3H3YRGoqjvfLqCeiySrNYqiviLLBpDGVwnJbxw0zaN8BLXJTQ==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-arm64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-arm64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Sdk.linux-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-DPK+VzEJoT+/YPDNP/nA/eDKfUICsx/PPwMlx5qUXqzzNRrvm/R45sDb6I7lr7m8/0IsIKWLfMTaLgy204wdDQ==";
+      hash = "sha512-6GzynomSb3sd2H9q3ylsaIj9O3rU736w/0IJ3TkK0s9SYR3dnm4exj1JErUK97ASZqtWHJuyh0aioNZI2bmMYA==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-arm64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Sdk.linux-arm64";
@@ -471,11 +471,11 @@
       kind = "sdk";
       hash = "sha512-VBHJaTbtDNHjtsUrCctOuURiNJ6iyruguChXpdqDyl/04Jo3ru51pWgrrNFJ+aw53+SYclyD17B+Ws+jUTTMTA==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-x64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-x64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Sdk.linux-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-Tt0kc1d6gJ3hqkHlnL2ZP5u+/b5HGeplMg7XWyoHO9/XZO505HiOAjYgCVY/bmstQIQ8at07wIccL7vwP7KWMQ==";
+      hash = "sha512-mTnNl9hNazoUfEPnsoEYdykWyCPovOvAF3A31gl+VobuSSKm5hBNYOxjX1xpYPIjPDg+AO1sxhaWacTd5sAcGQ==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-x64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Sdk.linux-x64";
@@ -483,11 +483,11 @@
       kind = "sdk";
       hash = "sha512-5IK7TZPOOGpgE3FJIhKgPfe3ZNJheoXqesYHiRmEjTRpMZoGIWZT6y/5/8dUK/J4B0DfesDohcv+SeWheQ8geg==";
     };
-    "microsoft.net.runtime.emscripten.3.1.56.sdk.osx-arm64.10.0.15" = {
+    "microsoft.net.runtime.emscripten.3.1.56.sdk.osx-arm64.10.0.16" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Sdk.osx-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-h+GWYlaZR4ZJRtXzFfDub6V5RcRP7jh5nzHbX5/wmmd/l/55KMjOAXo7mB3t/ylxK3vRNlA33R7Dn+9RL45u6A==";
+      hash = "sha512-9N0GB1zgfpjLQCUfdkvvXYQ3hNKA3kN0eZldYXxEnjmOt0plXeG3EP3GRYJmIp+oSp135iGYU/i2En51iaLYCA==";
     };
     "microsoft.net.runtime.emscripten.3.1.56.sdk.osx-arm64.9.0.23" = {
       pname = "Microsoft.NET.Runtime.Emscripten.3.1.56.Sdk.osx-arm64";
@@ -495,11 +495,11 @@
       kind = "sdk";
       hash = "sha512-vHnWcm708fhes2U6vOtyNgSgn2oO2GUipvo1G/F+Ov9/Z5wUlrQ6ldvGq9RNLbY2xYy0lHeJtbPLxRmZ30+ZWQ==";
     };
-    "microsoft.net.runtime.librarybuilder.sdk.10.0.15" = {
+    "microsoft.net.runtime.librarybuilder.sdk.10.0.16" = {
       pname = "Microsoft.NET.Runtime.LibraryBuilder.Sdk";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-MTpMSqgyPyFbx+x25Kf74JCb+cSLW/qoR12eht1U2GCk7P3wcqLSpsfMp7ui938nBsSgoLaLBte5ihPTkK3dYQ==";
+      hash = "sha512-j5g2aO3Xej5FC9lD/3bjV6YphkVcY0xhntQP/1Dnm+jciqid44W74kkPmC7zGwIOqV3IpCxLzkU8wTxQ3A4O0w==";
     };
     "microsoft.net.runtime.librarybuilder.sdk.9.0.23" = {
       pname = "Microsoft.NET.Runtime.LibraryBuilder.Sdk";
@@ -507,11 +507,11 @@
       kind = "sdk";
       hash = "sha512-CNteyted7Hsam8dk5+RD9j2GujSqIHZWPyglvQzNy9zeincR8FYsPpD5c+kWd+Xbb5Jc6m+UFMZNtRjFWk/CHw==";
     };
-    "microsoft.net.runtime.monoaotcompiler.task.10.0.15" = {
+    "microsoft.net.runtime.monoaotcompiler.task.10.0.16" = {
       pname = "Microsoft.NET.Runtime.MonoAOTCompiler.Task";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-SuQrYFIF5UVYNWXu7MlPNoQkeRVPQck+MWTHdu3do9cby3uDW9P6LWNbWNXSi3Jaw8Az/+FFpjaRZ5D9azGoJw==";
+      hash = "sha512-wj3SpST9C2s5Na6zJ7AYPx+EiC9qfzB53p5/QJpH//DY8qpcM6Iq9ypKz7TKv8vQnzR+yyMKVyDQE91XFX1e7A==";
     };
     "microsoft.net.runtime.monoaotcompiler.task.6.0.36" = {
       pname = "Microsoft.NET.Runtime.MonoAOTCompiler.Task";
@@ -537,11 +537,11 @@
       kind = "sdk";
       hash = "sha512-N19sS8z437b8B7C34RHwUr8pf/T2FSL5fgM3jZVglh5TzojIdhp+trZOpHKM/L/12+sCDAbX/WggxzL056PQeQ==";
     };
-    "microsoft.net.runtime.monotargets.sdk.10.0.15" = {
+    "microsoft.net.runtime.monotargets.sdk.10.0.16" = {
       pname = "Microsoft.NET.Runtime.MonoTargets.Sdk";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-bWQ1hoXPsWsZcdFgCH2uu0BObE/dee7vvmxwSsE5EpZaJlxk5f6XtNJ1fq/B8i3FtFf+8uOs+99qfxf6wWMeIw==";
+      hash = "sha512-/b1CULHsYo/QaCw7qJwtDCXAGbUJ8YEIPiiNGi3u64xkdfyqpdbvbKWWmyJI0V9LVJyCE6kyvqxAZeeXcIoVGQ==";
     };
     "microsoft.net.runtime.monotargets.sdk.6.0.36" = {
       pname = "Microsoft.NET.Runtime.MonoTargets.Sdk";
@@ -567,11 +567,11 @@
       kind = "sdk";
       hash = "sha512-kp0CSAyfCBqnRqnXWo7MXu0H3UDknm0OitIh3PHA/5iN69wXAvsqiVPpjGMsWxUYiLY6DgziCGiEWqEsiQUkuQ==";
     };
-    "microsoft.net.runtime.webassembly.sdk.10.0.15" = {
+    "microsoft.net.runtime.webassembly.sdk.10.0.16" = {
       pname = "Microsoft.NET.Runtime.WebAssembly.Sdk";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-P4J1u270ZyuaNUqnE0dQIxL7eWLNZXN+F5FdytcHaXj7m8RA5NQBCR2Y8cCXMtLWOtOH+owiZd+Rv/2MgdCp8w==";
+      hash = "sha512-eTF0slQfXCAaz8arlu2ws/Rt/h7keOJeQSMLG8kL+hBdjvWkGulE9WIUwzqhyYO4EsFgIwzYF5MLwVv31uUB1w==";
     };
     "microsoft.net.runtime.webassembly.sdk.6.0.36" = {
       pname = "Microsoft.NET.Runtime.WebAssembly.Sdk";
@@ -609,11 +609,11 @@
       kind = "template";
       hash = "sha512-kGST7snbbl9tnizcQydkgNUE381Gx3/BgSKvpV6N5X/K5LFgAceAu7ILDuC38abHMJ73R/DR9wloLeIQO3wpgQ==";
     };
-    "microsoft.net.runtime.webassembly.templates.net10.10.0.15" = {
+    "microsoft.net.runtime.webassembly.templates.net10.10.0.16" = {
       pname = "Microsoft.NET.Runtime.WebAssembly.Templates.net10";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "template";
-      hash = "sha512-LJ/Phk/4CSSemWJlerFOWsyfeGMQIp04wocp3az6/Hn5mSH+5cpkXCp8OtfreTekqg7c7ZB/bliF5wrVJT9CVg==";
+      hash = "sha512-O8fA8u7x6wiqzIK6u/8nnHmvLaEUqR0+KZ7YE2VFcNx2lY5UkcmMZGnmeJiP0hnwXalpJAdhdTid3+XbujVWSQ==";
     };
     "microsoft.net.runtime.webassembly.templates.net9.9.0.23" = {
       pname = "Microsoft.NET.Runtime.WebAssembly.Templates.net9";
@@ -621,11 +621,11 @@
       kind = "template";
       hash = "sha512-dJBYh4H2rOz3ObGrVXiVTqOhtKGl3VFwEUIzSGouwXcubMZmOkS5HplXSY54jla0CNlgisXZ55Q5iW+j5mseyg==";
     };
-    "microsoft.net.runtime.webassembly.wasi.sdk.10.0.15" = {
+    "microsoft.net.runtime.webassembly.wasi.sdk.10.0.16" = {
       pname = "Microsoft.NET.Runtime.WebAssembly.Wasi.Sdk";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-plsRTginAAQwT26K83hLJMHsOfWkjGTuZv9mqGEtBMc8THtd3x23RxnXaEEWS8wTaKxPE6IHn4vxaotImstPTg==";
+      hash = "sha512-yjOkhA7Op/3+zFQIp1Eco8oilQ76PsTtKsfPJCyZplOPykqKi5E+h0HENyIRiE9IscH+OhKP0MBThRFyUlctGA==";
     };
     "microsoft.net.runtime.webassembly.wasi.sdk.9.0.23" = {
       pname = "Microsoft.NET.Runtime.WebAssembly.Wasi.Sdk";
@@ -633,11 +633,11 @@
       kind = "sdk";
       hash = "sha512-tY3uRRyGiWwVBekkkj74mpzFwncoEqVXPQhn6iENfaNkCkQyAMJ+1UR2i+qhFJ7IoOahR0vhI3yUtcN2FfmTdg==";
     };
-    "microsoft.net.sdk.webassembly.pack.10.0.15" = {
+    "microsoft.net.sdk.webassembly.pack.10.0.16" = {
       pname = "Microsoft.NET.Sdk.WebAssembly.Pack";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "library";
-      hash = "sha512-sPAdbG/myETd/zjCLatWgAyas/7a+Z8W7p09JVakswEOVfZjLkSNTLmSGbH507cFNR0YbtTGwj3z0z3/ZYH02g==";
+      hash = "sha512-4jkDTAcNu1LS1KqT6NcGVtdqrKNkKonhlAB3XtbgoYI+27JROswvvy+x8hZK/dkMMKgszqBdThasNgxHoa5CxA==";
     };
     "microsoft.net.sdk.webassembly.pack.9.0.23" = {
       pname = "Microsoft.NET.Sdk.WebAssembly.Pack";
@@ -645,11 +645,11 @@
       kind = "library";
       hash = "sha512-fWTZkrW6Qx2l2BHT55b5tZ8LCm9mJoP+Xy4TsM6Etp9bthtOsBONJhaweQuE9I3d/AibYQ4b3pMsDCoTQ3hbew==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.android-arm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-BNISj/b9ku/QZHpuSkSGvKs6f4CSzqqcAyi2gIampZVgWpmRZwS/yDS0j/R0xWdAxkYd1OIu8sokw6O7f9bzRQ==";
+      hash = "sha512-ZeAKizRaxh/puUSPHpE88mJGwqiOYWjuuKMNIzksT3zjT+IvMm1YEdvpFXDs8Ml5kyFAyrbp5qrIrM+1V190TQ==";
     };
     "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.android-arm";
@@ -657,11 +657,11 @@
       kind = "sdk";
       hash = "sha512-1V7gjS+1Qzqpxpji0tCysl+n3fEEyJHIBkc5WyzkQU1mCCyQCKarS0gh5bqMTrExHkw+6iRT5IujXr6g1BLUIw==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.android-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-Yd3UnGjON2r3B4B4Q/oeGL0S1lp4TGxqbuVce6gkZUrI43pkWIXlAl7/9ZVlb8ec6vKp9JD2AuaToumLzHC3RA==";
+      hash = "sha512-wnrRRERmfpDDhvbpktqgPoj8ik0kBsrTDpWXbAnyBosatKsPPGHhgvaMjbA65bxlvqeQTrOEjyrE9XimQ/kUxw==";
     };
     "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.android-arm64";
@@ -669,11 +669,11 @@
       kind = "sdk";
       hash = "sha512-ps6WK6OJnuBGlKbTM0zG66PhXk63M7RYkc2Y/XfgPtwwFEOb5spyn9GA/iz+AGJlIME4Iw89R4FHAvE35gvVsg==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.android-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-UK5CgjH1SrGn/ItD9SeBMb1jaUO6t8L6XOT6v5SkCSHWCmudB3yeeQaqUlpZPZ+pte1WyrUVQcsgT3gOexMY3A==";
+      hash = "sha512-Nnd7JaPfwSbsK0qZMnSK4Zi/EKXprK/BhMKc1gqJK1ZrYKbJNgTwnTRegmH2+jPk26ZNh9mSsHbcZ3/rEP2XNw==";
     };
     "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.android-x64";
@@ -681,11 +681,11 @@
       kind = "sdk";
       hash = "sha512-3lFk6tUt2G/pl/zWbYo4H5dZswzCuykQMK1EHT8jiFLyD/u3kh5Wj/vcHNBtVrkD3eztw8K5/der70pc0DdSLQ==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.android-x86";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-KfhX/qxa/NOZdfgD/QeNoI1adCH/kfACaMByosSoJOfQ5cKu+a7Xk4R4O2htbBSZrKISjXs7L05pKpzQd0ZKTw==";
+      hash = "sha512-pC/teTx0kFDxWff3/SpISTDV+MOGGVsgnbToNAq41UYbK44Kk7gyFGKQapT7yoxApPYpu0wR2yLfghMjwjUVnQ==";
     };
     "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.android-x86";
@@ -693,11 +693,11 @@
       kind = "sdk";
       hash = "sha512-RtC7TDt29Us0BY3ZhKpjKAaYsGzrMFkf4CVmLL1hCPyiY4jBlHhW3MT8cN00BnSGPtbDtLeoSk/GE4DA+ShIyg==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.browser-wasm.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.browser-wasm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.browser-wasm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-GnGbWlaiMeUS8jKJij+Ph4mfABYZF/sT9uD8JZmZi88J5lD3EiXfQCNb1DtiH2fvDbhT8r2DAsrWdWoUcQXF6g==";
+      hash = "sha512-jzujU2Kh4hMVSWq8s6Du3b6dN62MFXkZIp25AQSpQw2poHM/HqDFddKkQCo81BBOAKC9U/d3UCC+430vJ2w0YA==";
     };
     "microsoft.netcore.app.runtime.aot.linux-arm64.cross.browser-wasm.8.0.34" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.browser-wasm";
@@ -711,11 +711,11 @@
       kind = "sdk";
       hash = "sha512-NQchTFFU5cQp5vPUZJD90BG19NouJo3nhBumSnP9KVBX1CwBQrGStNzagMi6hJf4Y79Uc94xsNZ6WLfGSAhyxg==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.wasi-wasm.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-arm64.cross.wasi-wasm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.wasi-wasm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-YFwjl3UK8DSOEF6LTZle1XSCA7KrPLVJY2kh0Qpy77VwuLNn1LgFkYlh8ybcVN3VnZ8DlzKODHOkOVd1EAzcFg==";
+      hash = "sha512-30nAykIrUBLzkDXeZ/9dkKRE8JPbpqyqdhQzSoL+sje+aCSyZsh8pEIpvttKz5YES1KCY5mmP4Bwb9xB3Zs75Q==";
     };
     "microsoft.netcore.app.runtime.aot.linux-arm64.cross.wasi-wasm.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-arm64.Cross.wasi-wasm";
@@ -723,11 +723,11 @@
       kind = "sdk";
       hash = "sha512-Jlccf35iW3XAfoYvnEFq2+v9ZkoE5UZolCiOci6fh1LQ/dX/Kh0AMxiQiLOccrPTc5ntswGEbqtdOSa3wrhNyQ==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.android-arm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-knAdP7RUvf6iD5fRunXROBjUHP73Low/J+DRiUjM9Ff4D87i7CIpEVXe2F7MTtcWq5yB4Q5Q7ElAlhFVRtzIgg==";
+      hash = "sha512-w23aYbmbeJS4kcGyVfbzV0qYalDTeimukF8Xv5KQPhDIOVrFyA7sST7zIFxeKyDNbdRy6FIxV8098OEoURl47Q==";
     };
     "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.android-arm";
@@ -735,11 +735,11 @@
       kind = "sdk";
       hash = "sha512-zmlDFxY6CWE7tP8oZUBafJ/8B2Yfrez8t8lngsXD/WEpnO1Kw+KjqfEsN00Fk3ej3slP1ZtnS0fpB0teWOKkyQ==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.android-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-x9gDJcT1SB0s4WI/4jTGOLo64Xl3OwNtCQfTKUCmt4eTvOWqVmTwPa1QtRhgLr7EZm/2rC9FUNxXoPyXeVTj9w==";
+      hash = "sha512-645llru43ZDGMabsXi9+QVKDXpiDYDHr9+ytYnmClc8056tf+ED5tEfVLbvwew92noE2jxW6BX5Ra4yORRpbqA==";
     };
     "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.android-arm64";
@@ -747,11 +747,11 @@
       kind = "sdk";
       hash = "sha512-5MfEIvN5ZstsFr151wZfRIMma5PQKP6OYMoH8lhCqK/LcEEVoBVDVCoMocmO7UgK6ZnjomTRwTIOL3LHBpNHhg==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.android-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-H3Aqc91wYj4f0AnTZpFgwmdiCSMhQQ+xud/vnVfYTEpPl/g//lyP7HzWge0B1UiAQe/YNQ/6V36glu55bYZ2QQ==";
+      hash = "sha512-zCa72LCPqozvKyem9frqqRZE7CSbDr0J4fZ8vWfbvKw979ckm1MzfPGqDRghQptFeq2myAfrl0Bi0/IzGC76EA==";
     };
     "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.android-x64";
@@ -759,11 +759,11 @@
       kind = "sdk";
       hash = "sha512-uqEClgrhb6NsYvFKTdx2FX8sEorMrJaV0Y8J3LOst4SLrJQNep4BVs8DOSqTc1C6ZcFJSlO6Z/zewbmSwhWCjQ==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.android-x86";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-irCWNpa4MCvXljppD64BnfLT+FBmD/zPYyrp0eQsSczMdxYblpvGsKRovTgniJlyNEvziuRksXSJP8lHsJeKIg==";
+      hash = "sha512-0Bzgob2Gj0hrf2lpmdxT5CD0AjBYu6/2AyE7l8pamaCKKGBRE1buN21i2g6n84mIf8AT5uor8XEZjEN0YphA/g==";
     };
     "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.android-x86";
@@ -771,11 +771,11 @@
       kind = "sdk";
       hash = "sha512-O/nQsdyfNIVPowpIHVKvEQ7QS0qJe4HjHkWVmFaWjOrnJRnJDgDswzb6ngw4DQtlcG9MTOe2fRcvO08TvzwOHQ==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-x64.cross.browser-wasm.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-x64.cross.browser-wasm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.browser-wasm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-05OLgr0I+ZDPobjDc72qwYuSgaSDbvvAeKuf9dBRIthU+Wy5clP25CMaLWfTX1PHYgyI8zpARo/Q+Mvyx/SqUQ==";
+      hash = "sha512-fisf8cCq5bKcBValezg4V9zjplzEasw1+M8pcb85XSG19wKNH4X3Ri0eRCammN9RMQ3e9jC5cKh47auccngb4Q==";
     };
     "microsoft.netcore.app.runtime.aot.linux-x64.cross.browser-wasm.6.0.36" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.browser-wasm";
@@ -801,11 +801,11 @@
       kind = "sdk";
       hash = "sha512-iqChvsp3Q8IfleN8wSh9ihYxXcx38QqMeEh3FglWR932384jpC6yAYWPSVAMUBWuIYFd9rSpIMIsPg+LqgHeQw==";
     };
-    "microsoft.netcore.app.runtime.aot.linux-x64.cross.wasi-wasm.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.linux-x64.cross.wasi-wasm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.wasi-wasm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-UbreVD6f+EPy5j/oIf+r5PtcSIGm9lc41auqJxdqjX/8f2NAfQNpiMCpa4NkClzZTQ1BuWwhLKDgT017DWdOkQ==";
+      hash = "sha512-FDLSgBJdauQug2xaGOdVlfMA6QlNQcVv6lgtv07SnNjHvDergKrbpDPpsLdFEPCEYL2WpdNvrFSTTZhpXDwXsw==";
     };
     "microsoft.netcore.app.runtime.aot.linux-x64.cross.wasi-wasm.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.linux-x64.Cross.wasi-wasm";
@@ -813,11 +813,11 @@
       kind = "sdk";
       hash = "sha512-3HWgLELCIS7mGLYC4Q9G7ipGCkoiiK5vkux+9v0x7VMICBx+Kwm/VFv0a/n7f3zxzv4Z9wk9lJHuoncp/4NLMg==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.android-arm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-kwIIHJMNwAmV30y6JowxHzLHflshGDjp8PA1QCDrp2584/jEdwxTr2u1AiBANh++QkoqXLI17W4gip6jSkk1sQ==";
+      hash = "sha512-Vazt0CfgdKsNMFcapxj+MLw1+ZoDg0M2qhiWkvkPGv8e0d8k0XaI0DVAVn5edNHIp9iQg0D4MHoFilh6xRo3eQ==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.android-arm";
@@ -825,11 +825,11 @@
       kind = "sdk";
       hash = "sha512-LW5X7Ltwbv020KgoWwXRgsRthKoLBp731rhV/5RflRoA4F528KJQHFLv//4gjFt8BbV3wEr9rW1lOgpiGetFvQ==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.android-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-XZuu8t+M3VQatv+8Y4zUqJ3rYNPJk1jmTNlw9yPXGjH5sGNPuwHlAzQ3n2f9btQB8c0pGeoIINQO8nchGSbhYw==";
+      hash = "sha512-q6Ft1fzOgHOCWmcaDMwmFKrbvCR/8AoZhdMgH89cIFhT/HiNIOFA3tpI7I5t665OSwy3mkVtQVPdHywbK1Ocsw==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.android-arm64";
@@ -837,11 +837,11 @@
       kind = "sdk";
       hash = "sha512-r7sTV4Cm4dgUAXVkbipG1uQi3qgihuL43PkgKnU2FFrws42xnz7Q+jvodJJWewVS8svKbZaJj7dkDK4DjLicCA==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.android-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-iNz5WM5ym6qlYiluQEKg+cqaX1vOstKNa0xF2VmY4EG0zt28HmdZSI1oeZq+obobbNZP4D5L0VivRON3wkMwhA==";
+      hash = "sha512-+8kGxYs+Y+/NtpQWhvXADW5JLbtzAXbtfcxWZLpPJZ9ZIf+SpN30uUwWg8ynK8GsoDlgYNk48j0WY90d24f2RQ==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.android-x64";
@@ -849,11 +849,11 @@
       kind = "sdk";
       hash = "sha512-aa9fLB1gItar3PeSffXKukm56ZSp6stF2On8aIkSGottTsj+hFbmclRv465ELZJ2udm2nzvudaXCMmuXAXnELQ==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.android-x86";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-0Db8TH+z8aIRlviyIOZ/r7tIwqzUuu1CxOozl3feCA1edX98ppKkayKGlCjducGMKd5Aqzm/P/9O31qIy9eKoA==";
+      hash = "sha512-PcCnHqIHdHFxyGJ1nCtw9a8Zk3UV0gyS4tDs7xmd/Gz/Bkd553bEorWONWCn6i4SUhMqWwo9/suX2KsKDxAeTg==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.android-x86";
@@ -861,11 +861,11 @@
       kind = "sdk";
       hash = "sha512-7i42BxRH9XjBMbGYYSGFbYUsFp2Hol8xFfWOPH0rNMI9ZUx3Wpxnzm+swQQeJp40Ip8GrBZt6TzYARGL0e7CBg==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.browser-wasm.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.browser-wasm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.browser-wasm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-u8SWtEphTkpAxaBQY8AA3Ru0evfv8Un/bAMnFeKb2wcLSYGZ7mR0eBAEHuIiFrPx+ryLSBOS5UhSTNzHSQIKGQ==";
+      hash = "sha512-A+joFIAjZGL2TS2p1VMdLqUY/jXox6Rz/tUS0m6P2CRy5VI0r8mlj0g4a8w13nVf48NE7nWjqX2V9F7b7CgGXA==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.browser-wasm.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.browser-wasm";
@@ -873,11 +873,11 @@
       kind = "sdk";
       hash = "sha512-QBfy7CSFuVYQBgOOTkZz3HNc2+67pjS5JWS/add8XjqxEmyPDU/D/MXwFc91c4v0VkANNwA70ahu70oaqMkvsg==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.ios-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-9F0eaR/FZBAU1lXQO7F/+vJwQ7yCUFdP6jUNJKY8vIadDM44NM7ferGkCJkHeWJ2bR4n58WjgQGsxdr+C3tD3Q==";
+      hash = "sha512-pp2LeTpUAcpyyQBOLCBpsU0/VA4Ba8Jb4WvZH/90lLuaBCqlKJVkbMLOlRWp1lmMHDraL8M+ILiTd/KrSN5vlg==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.ios-arm64";
@@ -885,11 +885,11 @@
       kind = "sdk";
       hash = "sha512-WvG0gimgKM14+6vcFDHvI53yBVCjzmM/NSaY21jYVzfHYLNlBJdjlpSg3uwH2iLAmLJ0/4FwMTPL4yr3VettwQ==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.iossimulator-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-qnurKm6MWrC62qFbRiNQGOoAZSP2Uw0oAfl2uDgXmz/w7zDV9YzRqYDX5jcnZctP5Bs1VErrpZZTerXK5dvEhA==";
+      hash = "sha512-nrsa9gdi01kJOg4otuww5s5DwEBjdbfTglnb/1JYVmVd85xmRlUAJWuSiQvEgCMfi6+6caVrxtLnNuDVjfisSg==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.iossimulator-arm64";
@@ -897,11 +897,11 @@
       kind = "sdk";
       hash = "sha512-A3+zmyUD5I0VeLr4RW1Qqj0/pKfqw/PyivQXBzS0c+HDGAo5P6qsmu3D3PrPfDZsBA59VR7Yf66BukO7yvVayw==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.iossimulator-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-6aA8wedFcMyMycZrxExwLENXS3KUqLDn9o3d5so77NsWmV+nU6NrQzp1+OG+58wgb5XwBeEP3jdDrEV7nXxoZw==";
+      hash = "sha512-ITlfAYGcQXLW4XqYBUhG4y2TUNfNt0ipBu/YhZEZm+oAqP+QhbdT2BF1nHkDflITOqJ/p1DHjsXn0O9itkIcnQ==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.iossimulator-x64";
@@ -909,11 +909,11 @@
       kind = "sdk";
       hash = "sha512-3YALSL8UyL+Zmp0UW5ZYzA9zsRQn7E5smX9kS7i40zYPRDI+kkKY/0zhQCA9/H0Wii8NyUGxfevlXi0MLBaSlQ==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.maccatalyst-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-7x6NP6vQm883Ak6GbxKSqGgcPh7ga1oL0nFfok0UP0ynrVrMPkqqsN0XFubwrtDZ0vLrqfTEl7UdpwtxCDZZHw==";
+      hash = "sha512-4VGIrQcvSBV391kum2u6YpKn9nNmA5Sr40I9BReTPuM2aKSbIUMNr7it3PvqInzPsyrZJ1xwenDv6CuB3gfX7w==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.maccatalyst-arm64";
@@ -921,11 +921,11 @@
       kind = "sdk";
       hash = "sha512-TGccgDdjeWtaTJw6b3++C5DyfOL6B2e3L+k/XJ8xr51666qebtRWfNq0MJ+KWpU0maruRJ4PANdsNBez7KrsSg==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.maccatalyst-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-6ti9JTEUnohRf67nnd/+DOXCi9WeK2MJMa+C39MQeNNNM71jtPftgqWTCwKJOXt9yjfkPK/77ODPTIfvpii9pg==";
+      hash = "sha512-CpuAJRzBIlv8DMMby1BbfIRS+pWDp78buIpykiH19nEKt9zXrSEZBEufhHH531xswzpOE6bKx2w7REzqPocN/g==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.maccatalyst-x64";
@@ -933,11 +933,11 @@
       kind = "sdk";
       hash = "sha512-B53tUzx/EBfQusdvz1z96TMv2+JXk15K76VupcVgaEU9NSNGyUBdMSGAJ+Edo2k/dHGmbpuZi8DLgw8imBI+zg==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvos-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvos-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.tvos-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-yOLSbHj9ZkEU0ENZBuQj+HbFjLCsaCG4I4iMdlp26yG+Nbzllv1YO+BJucrXnr8VpTY8QlKLwbt+eQJJ+Uumlg==";
+      hash = "sha512-9/TVv0DrV+6OfSZsZYWnR3VV9CXqbQXrnqkYxT8PHG/CY+f0KijlSnseiWp/kGDvZnq94UA5n+8vNA0ond9KTA==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvos-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.tvos-arm64";
@@ -945,11 +945,11 @@
       kind = "sdk";
       hash = "sha512-tHYeSUrxtk1yXhg4j5bGeQREgy8s5k/CmfuFcjbKmK3lq98NRENHRz5xCNPqvWwqOmAX9dThAWODuRsfhEEG4A==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.tvossimulator-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-YnnnG5qtVPhIq3sIVRjFvU4fN8zG/u0lR/1HHAGPhI/wH6JGfXeY8ZyUtsSD6J/nPaw1sIdMcy/MBEEKiRO0hA==";
+      hash = "sha512-ZonAByKSMa+lFok2Nvgp9Wub4+ArFJIwnZGbMotj5s336DUI9cXkjGncjiFj/MJ4uuC5rLK+uZzTmDxQRCPfSw==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.tvossimulator-arm64";
@@ -957,11 +957,11 @@
       kind = "sdk";
       hash = "sha512-azyzqLb2bdnb9eRvX6dIqNEH5Hh20Sp0bPvvFQjJ9DIftOAyXJcIDAoAHWkggwOickpIXIm6Gg/sr5dCi8Te4g==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.tvossimulator-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-ATRsvrmkd3HRmI60eb/yPd+U7z9u9X6YMITr9RytMnZjqoMD0DcO4sKZHe3wXeItU4Wsoje+W0vU4Mv+r0+isQ==";
+      hash = "sha512-HBM6VUrf/dL4tIH8digRevoZtjRmhXpKPibtDplnH00ORG+nd4XZ1KIeDsyo8GI2A8s3/C7ZAhxAD1i/Sh3fYw==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.tvossimulator-x64";
@@ -969,11 +969,11 @@
       kind = "sdk";
       hash = "sha512-AxizUDCg3F2C7+OEN6v4RguXD1y+e0JkVHKDri7bdA9xE1v9qNyR2L5lN4+fYYZg1rX6RPL4iQOb3JepZm9bTA==";
     };
-    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.wasi-wasm.10.0.15" = {
+    "microsoft.netcore.app.runtime.aot.osx-arm64.cross.wasi-wasm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.wasi-wasm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "sdk";
-      hash = "sha512-hc+IjXMykySc79jzUaj6TBnXCdhPoAC1cjbNTJ+gwYgpAX5Fm39texdU+Vc0ieGz3kHKwwTelS93mcfSHiBgsQ==";
+      hash = "sha512-p4cXrZWmkcIJ06MQX640TJHESwgHHGQTxfWOBMjq4MCxOyMQds3DbiSDO1RplPNrliMHSAUIZfmAvWLLr7CoGg==";
     };
     "microsoft.netcore.app.runtime.aot.osx-arm64.cross.wasi-wasm.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.AOT.osx-arm64.Cross.wasi-wasm";
@@ -999,11 +999,11 @@
       kind = "sdk";
       hash = "sha512-jg3KU8vWaWQOBJBC4UV9BkiCYCLyWE4YCAlFl8X/4xUMLtLzWKv9pIuLtbQ09U8VhaDLU1cG2pwlf/LMkI5lrA==";
     };
-    "microsoft.netcore.app.runtime.mono.android-arm.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.android-arm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.android-arm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-a/2WNZf/R6MnVCUU+stOW1gmQYJijXkADVxzpPLicXbIHi4QBZB2B54NupjU16mPQ3RMMqZFrcLGsIYi1f355Q==";
+      hash = "sha512-QS9z1JCe7UWGwNj1+g38Hcfpn+XEj0nN3IRBeqLBs49lga/NYPfn8C5f6XuRtn5UlJeY2+nE6i+0SJeEsfwxlA==";
     };
     "microsoft.netcore.app.runtime.mono.android-arm.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.android-arm";
@@ -1011,11 +1011,11 @@
       kind = "framework";
       hash = "sha512-wBtLwqBQMaygB09TG8gYGhvsOrSKE/HAM/xEavxSU16HBjNFB7qXxPv2JAebLTg2jEa9uEGE/BfINWUF2o3LuA==";
     };
-    "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.android-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-IZGY8iGvtVsn0ytaqvMwqvpSt01z2Xmh03KPNLQSMWEFs6eF+XkvwGiDk09wNhah36w1CYW2OKGYnc8XZYQBEw==";
+      hash = "sha512-Ne7j8rrUkWouvRy8FBj9Ku9HkUYhW5OmoOKEDYyeiqaL7Fc5StGR8Vrt1zFZOMaCnqDxe2BQ4fj3Ble1ecRfSQ==";
     };
     "microsoft.netcore.app.runtime.mono.android-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.android-arm64";
@@ -1023,11 +1023,11 @@
       kind = "framework";
       hash = "sha512-TCBYH2mNSyyP2+791uGT+zdgmU/Etwi5a/B/g0lHhgWAPXmMzEIh9Pv02PUoZFfBZDXsBPlhhzisLMI1JDIAgw==";
     };
-    "microsoft.netcore.app.runtime.mono.android-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.android-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.android-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-73rCBzmIu1Z4eX1bVrUP4YdhH5IosYp0d/tY+XTC3n2fgTXmb0XU4zuaVEosElHogIkPjKfkWRjsldBjNqiDYg==";
+      hash = "sha512-EPeVCq88A/tfSh617UnTpw9OGIpPEmsAdgjDKK5tolBt+c9ebF1L33dr2cGh/FFnJ5TBy3u+VMeafMhJN3DmSg==";
     };
     "microsoft.netcore.app.runtime.mono.android-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.android-x64";
@@ -1035,11 +1035,11 @@
       kind = "framework";
       hash = "sha512-knPQQR07yvszTmmM0QX/LzWw45Kehaolmre7SzXmZYmjITveV3PQcQf9TzUUhybRRTefbS+9LxZtZI4lgUIUFA==";
     };
-    "microsoft.netcore.app.runtime.mono.android-x86.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.android-x86.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.android-x86";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-SXnib1SlEkleLcrY46qV9wfIWndoSUT0g5sRXv3PuHRUgGDJp6l+FNBbSzm9oAMkxSZpCIMaAbVqTOixsFJTDg==";
+      hash = "sha512-lTv2gvI0y0ttgQuXxNAOes7c9VanacUQ69UDRJltNtSTji4Weo067HSEfr4h6tgNT/+IskZJZ9b5/YapZciQmg==";
     };
     "microsoft.netcore.app.runtime.mono.android-x86.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.android-x86";
@@ -1047,11 +1047,11 @@
       kind = "framework";
       hash = "sha512-vHBy4P6iv6pcG/JwuwgAvALTpBf2lBKu9/T/UYFY4WpPS5o3+oPWrlgCgzHa+BCFhDqAYfeDNE2vNQZS4zTvjg==";
     };
-    "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.browser-wasm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-f86GTdEhWupPFJHDoeZdcqIg8CAlX7M57UEfyEB3bWNO83vZQQtPirOhdHxM533RVRtkt/zjtPqaTDzZ+EWTWA==";
+      hash = "sha512-tFFzSps/brOJzoVRiuFCmI4Hc8dM2ak0LFn7VwSlFwKj3MYdXpe/gWrxWg3l8GnkNdjaSnSWrTW+ez80X+sSRQ==";
     };
     "microsoft.netcore.app.runtime.mono.browser-wasm.6.0.36" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.browser-wasm";
@@ -1077,11 +1077,11 @@
       kind = "framework";
       hash = "sha512-Dz6ZZYRBPLb4mwW0Op9/FTlXSsCzTeaJvEdSGk/0VykpStmAKfpKpz6IV+qfK+x4zHdKI9UdPCY8WLmt3UCWWQ==";
     };
-    "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.ios-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-a4SKduS1EGeasPZ45UwNWtN8tqIQkhfVBq610rDEqc6c8IPLuMMfDPlM2qt+sfVWXqZO7YW5lBIUOMnbK5Q/3g==";
+      hash = "sha512-JvuwwIZnRqpak4BUlShicx8MMvdxvDAGei0iPbyEzDj18SrhXZJ7iW3j9PcLp23aIuzELMKR0ryoe+W2tn8HDg==";
     };
     "microsoft.netcore.app.runtime.mono.ios-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.ios-arm64";
@@ -1089,11 +1089,11 @@
       kind = "framework";
       hash = "sha512-n1GQgmDt9arOS1nHwlpl9I4vMRtNA2/S27QSTrxjLow/Ih7lfUlQ+zuTWmZUgRDSJrqgDxbppyHqL5nJz3ddzg==";
     };
-    "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.iossimulator-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-LKUXBGAhwWIVUpj431Mi2pi65p+rXTNLFjtimlxixzPAbLPg9FOEWUmeBsn9qQC/FaY2FHtraheaVBoXqyU5AA==";
+      hash = "sha512-HcMH4HeJPNxQEboVURHdJXk5s222tjlPMbRvMcVmwUcFHtLuEDprpxW6uCUzl6qtVDiQVu5r4m80oQL7LfCH4Q==";
     };
     "microsoft.netcore.app.runtime.mono.iossimulator-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.iossimulator-arm64";
@@ -1101,11 +1101,11 @@
       kind = "framework";
       hash = "sha512-QoyEJvU5Fvmi6W0JcLScdv8+CmLKlwrW1dC48ffcw104XQTcSi5BKcPK4H0IPoA/JlpXpWp9xFFHdeaC8yE8kw==";
     };
-    "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.iossimulator-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-aeDWwpHTe/BypF9Wd20Qo6/0aZsIOakyG2pKi/Zi944suP6adryKF2/ur2/RE/AyRf1Kutkx6ftWrxaVwEY/JQ==";
+      hash = "sha512-A/xg1rTnnpx4MGdsq1zxE6FwVpQLd0rtf7IuCmWlivFM1eRihj/jpub5fc6Maxj+pMt3ZjCs+PIDXnqXf3Q7Vg==";
     };
     "microsoft.netcore.app.runtime.mono.iossimulator-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.iossimulator-x64";
@@ -1113,11 +1113,11 @@
       kind = "framework";
       hash = "sha512-x/8egaqk61B/UkE0rbNaiEMhDpfjWLFNEKqBvkZtJSn2E8bgUW/K0B1PoCDwLVqN6cKCD3aqlgK7aqk3HvurrQ==";
     };
-    "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-6/N7a9dJtPLmy7Tb0WZWyvCmGaAECqFB4kZj4RSQpaJrKEe1X67Ae46lYrYANdGDm6ZPvy6zqg3EC7/NS4z/Hw==";
+      hash = "sha512-yrNu7Gq7+L5yl1a33ju4VztteskCaJOY/eE8MrSMbcEfg+DUlmcRqBd0MpQ1j+Y/hg5qec74Bhbcy8+2b4M7Tw==";
     };
     "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-arm64";
@@ -1125,11 +1125,11 @@
       kind = "framework";
       hash = "sha512-mGglRqZSxf5pg0rc9SIAMGYWDFX+KXtrzfUq4UiICjFN9Myjg9znjrInR6dSGHz+1sKqhnWvfcTx1inxgUtNBA==";
     };
-    "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-Fhifsk0431uhUj12+dgzsMSeU+zjx5Ka4Ah7QNo+97n36V42d+rnDrc5O7k7pMQJWfTZE6WsIQ6kB6DdJzn7Ew==";
+      hash = "sha512-iJ2wUQtO5SO2ES0neAazYiDZyvH2te5ldIv6bL2rX4D+6bw3OJI9kKvEOwKlMxkM/HA7W6wAAjdtkm6Skz7MAA==";
     };
     "microsoft.netcore.app.runtime.mono.maccatalyst-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.maccatalyst-x64";
@@ -1137,11 +1137,11 @@
       kind = "framework";
       hash = "sha512-JHEXkcRQSn12ZbmzZZT1VXww9MpYB+JEaLPw9Lqqb1pBv+W5+G68lbK6WIL9OZDeHAbO9nkh0MCOgKR6wW+egg==";
     };
-    "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.multithread.browser-wasm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-EHw3SC3RVDplGNUlPd3l18FFf4f6zPuR/K3Jg3mbsWIpdunWdCY+iA1r+g6XXUUyZoBhGHhEIqE2sXNScNfTNg==";
+      hash = "sha512-Il0EYcpD5/uI8wtuSyoYe9CkTn+N6WWyXodt50Sa5H3tIbCuYXHZ3OZASkj0+lEaxmbmEmm6bZ1SxqcHVt2/Dg==";
     };
     "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.7.0.20" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.multithread.browser-wasm";
@@ -1167,11 +1167,11 @@
       kind = "framework";
       hash = "sha512-M4ADd5st2EOkS4UNRyzoRNV9e2inkSSyuGcrOzeuyiHiHwD7O2eaQeEtpCgxN2wcXPZzylPGJJ/DtEu5/CuzWA==";
     };
-    "microsoft.netcore.app.runtime.mono.tvos-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.tvos-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.tvos-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-jDLX9wryphrYuH9y7gDR93Pa8fz48eQvC15FFJT1l5UohNRJu/BWDwfHEGPO7ba/LP86NdEr54OWM+23xRSFjA==";
+      hash = "sha512-Ase4bBsXY7mem8GIU8MDrnN42azFcwdzOpAbXnJlCqH7OupCiin/vQbGdwM1z5O2uf/Q+sJ2/5z43RqxBaKezQ==";
     };
     "microsoft.netcore.app.runtime.mono.tvos-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.tvos-arm64";
@@ -1179,11 +1179,11 @@
       kind = "framework";
       hash = "sha512-qrDLEMjnTVT1JBlnVQ1xembi4h6A3Zaii9PkhPG7LUNKu8xwZH7GZ8Ol1pmfj62aZBNNYvibNtU9dVA1umWYAA==";
     };
-    "microsoft.netcore.app.runtime.mono.tvossimulator-arm64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.tvossimulator-arm64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-arm64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-A5y6+LRHcrnOFtQEUwUZ6fef6uIojEEFks3EdPmQFIXwao0Qtf5v2/kMVUE4/6t2EUEIiPET82kV7+kEnAaO0Q==";
+      hash = "sha512-O/64OTTDYGsdcE32QafYwnaWrYoFktRACTOT2mjUTdJsHAu8me6FxhcXUQcBz07NosDKcQWqXjtDL2sHmqo+Vw==";
     };
     "microsoft.netcore.app.runtime.mono.tvossimulator-arm64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-arm64";
@@ -1191,11 +1191,11 @@
       kind = "framework";
       hash = "sha512-b3Gwu1t01rG3ad0lRuBRpckrb0NDRG/mrqqzauUP6o86pfrk3lRJkbsOqDNur3Gci071XUGbSGokddRqCy3pNA==";
     };
-    "microsoft.netcore.app.runtime.mono.tvossimulator-x64.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.tvossimulator-x64.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-x64";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-NhZrqMDsz+xdAhaGzSme3QRBxlb4dm15doJ0Q1OrDrp3P/qh40jdWpFzLku4hcso1I6wBVupV1uW5pB9+47pog==";
+      hash = "sha512-LdgB0y0YpNYg2ResH6D3CpQodIW/v/RI7qyo3krZtfwU36c5CkSGR7/yUieF2EVESvUD6F1vhz0Hx+yhTRP3nQ==";
     };
     "microsoft.netcore.app.runtime.mono.tvossimulator-x64.9.0.23" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.tvossimulator-x64";
@@ -1203,11 +1203,11 @@
       kind = "framework";
       hash = "sha512-6ADbbVGNoD+zXOEaRXW5PZ807CmfKfHbbnSWlzU86ksy1g+OIimn51vdu8cpvoJmgN6DIAVuSdG1TITsYQrE4w==";
     };
-    "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.15" = {
+    "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.16" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.wasi-wasm";
-      version = "10.0.15";
+      version = "10.0.16";
       kind = "framework";
-      hash = "sha512-dXL8AyaHPC1xp0arU5TtzL7SvQzVeEU+x+cRrYb0W8PXMnCTV7hJXRXLm9vOrW2zcBluqYg67ZTnFIf8a2sNQA==";
+      hash = "sha512-fXE0VP2zWI29pEt4i1gFv9+Oy2MHEGUnDhd8LCep2kdPINnlFIJ9kSClFBtDOEta4ZwsmerZR+LaPoSgL4v+rA==";
     };
     "microsoft.netcore.app.runtime.mono.wasi-wasm.8.0.34" = {
       pname = "Microsoft.NETCore.App.Runtime.Mono.wasi-wasm";
@@ -1392,16 +1392,16 @@
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.linux.36.1.2"
         "microsoft.android.sdk.linux.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -1438,8 +1438,8 @@
         "microsoft.maccatalyst.templates.26.0.11017"
       ];
       "macos" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
         "microsoft.net.runtime.monotargets.sdk.9.0.23"
         "microsoft.macos.sdk.net10.0_26.0.26.0.11017"
@@ -1475,16 +1475,16 @@
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.linux.36.1.2"
         "microsoft.android.sdk.linux.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -1540,16 +1540,16 @@
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.linux.36.1.2"
         "microsoft.android.sdk.linux.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -1658,16 +1658,16 @@
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.linux.36.1.2"
         "microsoft.android.sdk.linux.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -1733,20 +1733,20 @@
         "microsoft.tvos.templates.26.0.11017"
       ];
       "wasi-experimental" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.15"
-        "microsoft.net.runtime.webassembly.templates.net10.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.wasi-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.16"
+        "microsoft.net.runtime.webassembly.templates.net10.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.wasi-wasm.10.0.16"
       ];
       "wasi-experimental-net8" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.15"
-        "microsoft.net.runtime.webassembly.templates.net10.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.wasi-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.16"
+        "microsoft.net.runtime.webassembly.templates.net10.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.wasi-wasm.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.8.0.34"
         "microsoft.net.runtime.monotargets.sdk.8.0.34"
         "microsoft.netcore.app.runtime.mono.wasi-wasm.8.0.34"
@@ -1760,17 +1760,17 @@
         "microsoft.netcore.app.runtime.aot.linux-x64.cross.wasi-wasm.9.0.23"
       ];
       "wasm-experimental" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.node.linux-x64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.cache.linux-x64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-x64.10.0.15"
-        "microsoft.net.runtime.webassembly.sdk.10.0.15"
-        "microsoft.net.sdk.webassembly.pack.10.0.15"
-        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.browser-wasm.10.0.15"
-        "microsoft.net.runtime.webassembly.templates.net10.10.0.15"
-        "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.node.linux-x64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.cache.linux-x64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-x64.10.0.16"
+        "microsoft.net.runtime.webassembly.sdk.10.0.16"
+        "microsoft.net.sdk.webassembly.pack.10.0.16"
+        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.browser-wasm.10.0.16"
+        "microsoft.net.runtime.webassembly.templates.net10.10.0.16"
+        "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.10.0.16"
       ];
       "wasm-experimental-net7" = [
         "microsoft.net.runtime.monoaotcompiler.task.7.0.20"
@@ -1811,15 +1811,15 @@
         "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.9.0.23"
       ];
       "wasm-tools" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.node.linux-x64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.cache.linux-x64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-x64.10.0.15"
-        "microsoft.net.runtime.webassembly.sdk.10.0.15"
-        "microsoft.net.sdk.webassembly.pack.10.0.15"
-        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-x64.cross.browser-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.node.linux-x64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.cache.linux-x64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-x64.10.0.16"
+        "microsoft.net.runtime.webassembly.sdk.10.0.16"
+        "microsoft.net.sdk.webassembly.pack.10.0.16"
+        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-x64.cross.browser-wasm.10.0.16"
       ];
       "wasm-tools-net6" = [
         "microsoft.net.runtime.monoaotcompiler.task.6.0.36"
@@ -1874,16 +1874,16 @@
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.linux.36.1.2"
         "microsoft.android.sdk.linux.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -1920,8 +1920,8 @@
         "microsoft.maccatalyst.templates.26.0.11017"
       ];
       "macos" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
         "microsoft.net.runtime.monotargets.sdk.9.0.23"
         "microsoft.macos.sdk.net10.0_26.0.26.0.11017"
@@ -1957,16 +1957,16 @@
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.linux.36.1.2"
         "microsoft.android.sdk.linux.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -2022,16 +2022,16 @@
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.linux.36.1.2"
         "microsoft.android.sdk.linux.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -2140,16 +2140,16 @@
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.linux.36.1.2"
         "microsoft.android.sdk.linux.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -2215,20 +2215,20 @@
         "microsoft.tvos.templates.26.0.11017"
       ];
       "wasi-experimental" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.15"
-        "microsoft.net.runtime.webassembly.templates.net10.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.wasi-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.16"
+        "microsoft.net.runtime.webassembly.templates.net10.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.wasi-wasm.10.0.16"
       ];
       "wasi-experimental-net8" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.15"
-        "microsoft.net.runtime.webassembly.templates.net10.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.wasi-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.16"
+        "microsoft.net.runtime.webassembly.templates.net10.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.wasi-wasm.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.8.0.34"
         "microsoft.net.runtime.monotargets.sdk.8.0.34"
         "microsoft.netcore.app.runtime.mono.wasi-wasm.8.0.34"
@@ -2242,17 +2242,17 @@
         "microsoft.netcore.app.runtime.aot.linux-arm64.cross.wasi-wasm.9.0.23"
       ];
       "wasm-experimental" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.node.linux-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.cache.linux-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-arm64.10.0.15"
-        "microsoft.net.runtime.webassembly.sdk.10.0.15"
-        "microsoft.net.sdk.webassembly.pack.10.0.15"
-        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.browser-wasm.10.0.15"
-        "microsoft.net.runtime.webassembly.templates.net10.10.0.15"
-        "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.node.linux-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.cache.linux-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-arm64.10.0.16"
+        "microsoft.net.runtime.webassembly.sdk.10.0.16"
+        "microsoft.net.sdk.webassembly.pack.10.0.16"
+        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.browser-wasm.10.0.16"
+        "microsoft.net.runtime.webassembly.templates.net10.10.0.16"
+        "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.10.0.16"
       ];
       "wasm-experimental-net8" = [
         "microsoft.net.runtime.monoaotcompiler.task.8.0.34"
@@ -2280,15 +2280,15 @@
         "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.9.0.23"
       ];
       "wasm-tools" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.node.linux-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.cache.linux-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-arm64.10.0.15"
-        "microsoft.net.runtime.webassembly.sdk.10.0.15"
-        "microsoft.net.sdk.webassembly.pack.10.0.15"
-        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.browser-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.node.linux-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.cache.linux-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.sdk.linux-arm64.10.0.16"
+        "microsoft.net.runtime.webassembly.sdk.10.0.16"
+        "microsoft.net.sdk.webassembly.pack.10.0.16"
+        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.linux-arm64.cross.browser-wasm.10.0.16"
       ];
       "wasm-tools-net8" = [
         "microsoft.net.runtime.monoaotcompiler.task.8.0.34"
@@ -2324,16 +2324,16 @@
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.darwin.36.1.2"
         "microsoft.android.sdk.darwin.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -2349,14 +2349,14 @@
         "microsoft.android.templates.36.1.2"
       ];
       "ios" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
         "microsoft.net.runtime.monotargets.sdk.9.0.23"
         "microsoft.netcore.app.runtime.mono.ios-arm64.9.0.23"
@@ -2376,12 +2376,12 @@
         "microsoft.ios.templates.26.0.11017"
       ];
       "maccatalyst" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
         "microsoft.net.runtime.monotargets.sdk.9.0.23"
         "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.9.0.23"
@@ -2398,8 +2398,8 @@
         "microsoft.maccatalyst.templates.26.0.11017"
       ];
       "macos" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
         "microsoft.net.runtime.monotargets.sdk.9.0.23"
         "microsoft.macos.sdk.net10.0_26.0.26.0.11017"
@@ -2435,16 +2435,16 @@
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.darwin.36.1.2"
         "microsoft.android.sdk.darwin.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -2458,12 +2458,12 @@
         "microsoft.android.runtime.nativeaot.36.android-arm64.36.1.2"
         "microsoft.android.runtime.nativeaot.36.android-x64.36.1.2"
         "microsoft.android.templates.36.1.2"
-        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.15"
+        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.16"
         "microsoft.netcore.app.runtime.mono.ios-arm64.9.0.23"
         "microsoft.netcore.app.runtime.mono.iossimulator-arm64.9.0.23"
         "microsoft.netcore.app.runtime.mono.iossimulator-x64.9.0.23"
@@ -2479,10 +2479,10 @@
         "microsoft.ios.runtime.iossimulator-x64.net10.0_26.0.26.0.11017"
         "microsoft.ios.runtime.iossimulator-arm64.net10.0_26.0.26.0.11017"
         "microsoft.ios.templates.26.0.11017"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.15"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.16"
         "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.9.0.23"
         "microsoft.netcore.app.runtime.mono.maccatalyst-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.9.0.23"
@@ -2520,16 +2520,16 @@
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.darwin.36.1.2"
         "microsoft.android.sdk.darwin.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -2558,12 +2558,12 @@
         "microsoft.maui.controls.xaml.10.0.0"
         "microsoft.maui.essentials.10.0.0"
         "microsoft.aspnetcore.components.webview.maui.10.0.0"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
         "microsoft.net.runtime.monotargets.sdk.9.0.23"
         "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.9.0.23"
@@ -2593,14 +2593,14 @@
         "microsoft.maui.controls.xaml.10.0.0"
         "microsoft.maui.essentials.10.0.0"
         "microsoft.aspnetcore.components.webview.maui.10.0.0"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
         "microsoft.net.runtime.monotargets.sdk.9.0.23"
         "microsoft.netcore.app.runtime.mono.ios-arm64.9.0.23"
@@ -2633,12 +2633,12 @@
         "microsoft.maui.controls.xaml.10.0.0"
         "microsoft.maui.essentials.10.0.0"
         "microsoft.aspnetcore.components.webview.maui.10.0.0"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
         "microsoft.net.runtime.monotargets.sdk.9.0.23"
         "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.9.0.23"
@@ -2678,16 +2678,16 @@
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.9.0.23"
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.9.0.23"
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.9.0.23"
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.16"
         "microsoft.android.sdk.darwin.36.1.2"
         "microsoft.android.sdk.darwin.35.0.105"
         "microsoft.android.ref.36.36.1.2"
@@ -2701,12 +2701,12 @@
         "microsoft.android.runtime.nativeaot.36.android-arm64.36.1.2"
         "microsoft.android.runtime.nativeaot.36.android-x64.36.1.2"
         "microsoft.android.templates.36.1.2"
-        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.15"
+        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.16"
         "microsoft.netcore.app.runtime.mono.ios-arm64.9.0.23"
         "microsoft.netcore.app.runtime.mono.iossimulator-arm64.9.0.23"
         "microsoft.netcore.app.runtime.mono.iossimulator-x64.9.0.23"
@@ -2754,33 +2754,33 @@
         "microsoft.aspnetcore.components.webview.maui.10.0.0"
       ];
       "mobile-librarybuilder" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.tvos-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.tvossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.tvossimulator-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvos-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-x64.10.0.15"
-        "microsoft.net.runtime.librarybuilder.sdk.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x86.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.android-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.iossimulator-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.ios-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.iossimulator-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.maccatalyst-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.maccatalyst-x64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.tvos-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.tvossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.tvossimulator-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvos-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-x64.10.0.16"
+        "microsoft.net.runtime.librarybuilder.sdk.10.0.16"
       ];
       "mobile-librarybuilder-net9" = [
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
@@ -2812,14 +2812,14 @@
         "microsoft.net.runtime.librarybuilder.sdk.9.0.23"
       ];
       "tvos" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.tvos-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.tvossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.mono.tvossimulator-x64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvos-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-arm64.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-x64.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.tvos-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.tvossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.mono.tvossimulator-x64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvos-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-arm64.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.tvossimulator-x64.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.9.0.23"
         "microsoft.net.runtime.monotargets.sdk.9.0.23"
         "microsoft.netcore.app.runtime.mono.tvos-arm64.9.0.23"
@@ -2839,20 +2839,20 @@
         "microsoft.tvos.templates.26.0.11017"
       ];
       "wasi-experimental" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.15"
-        "microsoft.net.runtime.webassembly.templates.net10.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.wasi-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.16"
+        "microsoft.net.runtime.webassembly.templates.net10.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.wasi-wasm.10.0.16"
       ];
       "wasi-experimental-net8" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.15"
-        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.15"
-        "microsoft.net.runtime.webassembly.templates.net10.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.wasi-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.webassembly.wasi.sdk.10.0.16"
+        "microsoft.netcore.app.runtime.mono.wasi-wasm.10.0.16"
+        "microsoft.net.runtime.webassembly.templates.net10.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.wasi-wasm.10.0.16"
         "microsoft.net.runtime.monoaotcompiler.task.8.0.34"
         "microsoft.net.runtime.monotargets.sdk.8.0.34"
         "microsoft.netcore.app.runtime.mono.wasi-wasm.8.0.34"
@@ -2866,18 +2866,18 @@
         "microsoft.netcore.app.runtime.aot.osx-arm64.cross.wasi-wasm.9.0.23"
       ];
       "wasm-experimental" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.node.osx-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.python.osx-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.cache.osx-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.sdk.osx-arm64.10.0.15"
-        "microsoft.net.runtime.webassembly.sdk.10.0.15"
-        "microsoft.net.sdk.webassembly.pack.10.0.15"
-        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.browser-wasm.10.0.15"
-        "microsoft.net.runtime.webassembly.templates.net10.10.0.15"
-        "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.node.osx-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.python.osx-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.cache.osx-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.sdk.osx-arm64.10.0.16"
+        "microsoft.net.runtime.webassembly.sdk.10.0.16"
+        "microsoft.net.sdk.webassembly.pack.10.0.16"
+        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.browser-wasm.10.0.16"
+        "microsoft.net.runtime.webassembly.templates.net10.10.0.16"
+        "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.10.0.16"
       ];
       "wasm-experimental-net7" = [
         "microsoft.net.runtime.monoaotcompiler.task.7.0.20"
@@ -2921,16 +2921,16 @@
         "microsoft.netcore.app.runtime.mono.multithread.browser-wasm.9.0.23"
       ];
       "wasm-tools" = [
-        "microsoft.net.runtime.monoaotcompiler.task.10.0.15"
-        "microsoft.net.runtime.monotargets.sdk.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.node.osx-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.python.osx-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.cache.osx-arm64.10.0.15"
-        "microsoft.net.runtime.emscripten.3.1.56.sdk.osx-arm64.10.0.15"
-        "microsoft.net.runtime.webassembly.sdk.10.0.15"
-        "microsoft.net.sdk.webassembly.pack.10.0.15"
-        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.15"
-        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.browser-wasm.10.0.15"
+        "microsoft.net.runtime.monoaotcompiler.task.10.0.16"
+        "microsoft.net.runtime.monotargets.sdk.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.node.osx-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.python.osx-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.cache.osx-arm64.10.0.16"
+        "microsoft.net.runtime.emscripten.3.1.56.sdk.osx-arm64.10.0.16"
+        "microsoft.net.runtime.webassembly.sdk.10.0.16"
+        "microsoft.net.sdk.webassembly.pack.10.0.16"
+        "microsoft.netcore.app.runtime.mono.browser-wasm.10.0.16"
+        "microsoft.netcore.app.runtime.aot.osx-arm64.cross.browser-wasm.10.0.16"
       ];
       "wasm-tools-net6" = [
         "microsoft.net.runtime.monoaotcompiler.task.6.0.36"
